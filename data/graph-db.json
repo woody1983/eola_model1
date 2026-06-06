@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "store_type": "document",
+    "version": "1.1",
+    "description": "NoSQL-style graph document loaded by the browser at page startup."
+  },
+  "relationship_edges": [
+    {
+      "id": "overload-mahele",
+      "pattern_id": "great-mahele-overload",
+      "mode": "overload",
+      "from_node": "mahele-h",
+      "to_node": "mahele-l",
+      "evidence_state": "broken",
+      "path": "M260 350 C420 330 560 550 740 570"
+    },
+    {
+      "id": "overload-aina",
+      "pattern_id": "great-mahele-overload",
+      "mode": "overload",
+      "from_node": "mahele-h",
+      "to_node": "aina-l",
+      "evidence_state": "broken",
+      "path": "M260 350 C430 380 560 635 740 650"
+    },
+    {
+      "id": "resonance-mahele-ahupuaa",
+      "pattern_id": "semester-resonance",
+      "mode": "resonance",
+      "from_node": "mahele-h",
+      "to_node": "ahupuaa-l",
+      "evidence_state": "aligned",
+      "path": "M260 350 C430 260 560 230 740 230"
+    },
+    {
+      "id": "resonance-reform-kuleana",
+      "pattern_id": "semester-resonance",
+      "mode": "resonance",
+      "from_node": "reform-h",
+      "to_node": "kuleana-l",
+      "evidence_state": "aligned",
+      "path": "M260 600 C430 520 560 460 740 460"
+    },
+    {
+      "id": "resonance-rights-ahupuaa",
+      "pattern_id": "semester-resonance",
+      "mode": "resonance",
+      "from_node": "rights-h",
+      "to_node": "ahupuaa-l",
+      "evidence_state": "aligned",
+      "path": "M260 870 C430 620 560 235 740 230"
+    },
+    {
+      "id": "resonance-rights-kuleana",
+      "pattern_id": "semester-resonance",
+      "mode": "resonance",
+      "from_node": "rights-h",
+      "to_node": "kuleana-l",
+      "evidence_state": "aligned",
+      "path": "M260 870 C430 720 560 470 740 460"
+    }
+  ],
+  "pending_nodes": [
+    {
+      "node": "ua-l",
+      "label": "Ua past tense",
+      "reason": "Language evidence exists as a candidate, but no student assessment event has closed the loop yet."
+    },
+    {
+      "node": "malama-l",
+      "label": "Malama",
+      "reason": "Detected as possible resonance vocabulary, but not drawn until the evidence state is promoted to aligned."
+    }
+  ]
+}

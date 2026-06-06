@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Haumāna Meraki | Dual Navigation Engine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Module 1 · Cultural + Academic Navigation</p>
+          <h1>Haumāna Meraki</h1>
+        </div>
+        <div class="student-chip" aria-label="Current student">
+          <span class="avatar" id="studentAvatar">K</span>
+          <span>
+            <strong id="studentName">Kaleo M.</strong>
+            <small id="studentMeta">Grade 10 · Advisor review ready</small>
+          </span>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="Dual-track temporal alignment workspace">
+        <aside class="panel ingest-panel">
+          <div class="panel-head">
+            <p class="eyebrow">ETL Batch</p>
+            <h2>Unstructured Upload</h2>
+          </div>
+          <div class="source-list">
+            <a href="Fall2021-HIST284-60351.pdf" class="source-card">
+              <span class="file-icon">PDF</span>
+              <span>
+                <strong>Fall2021 HIST_284</strong>
+                <small>History assessment source</small>
+              </span>
+            </a>
+            <a href="Spring2022-HAW101-61055.pdf" class="source-card">
+              <span class="file-icon">PDF</span>
+              <span>
+                <strong>Spring2022 HAW_101</strong>
+                <small>Language syllabus source</small>
+              </span>
+            </a>
+          </div>
+          <ol class="pipeline" aria-label="Processing pipeline">
+            <li class="complete"><span></span>Template dedupe</li>
+            <li class="complete"><span></span>AI semantic parse</li>
+            <li class="complete"><span></span>Star schema landing</li>
+            <li class="alert"><span></span>Temporal desync rule</li>
+            <li><span></span>Advisor sign-off</li>
+          </ol>
+          <div class="student-roster" aria-label="Student sample data">
+            <button class="student-row active" data-student="kaleo">
+              <span>K</span><strong>Kaleo M.</strong><small>1 flag</small>
+            </button>
+            <button class="student-row" data-student="leilani">
+              <span>L</span><strong>Leilani A.</strong><small>1 preview</small>
+            </button>
+            <button class="student-row" data-student="noah">
+              <span>N</span><strong>Noah K.</strong><small>2 flags</small>
+            </button>
+            <button class="student-row" data-student="malia">
+              <span>M</span><strong>Malia P.</strong><small>2 warnings</small>
+            </button>
+            <button class="student-row" data-student="keoni">
+              <span>Ke</span><strong>Keoni R.</strong><small>1 flag</small>
+            </button>
+            <button class="student-row" data-student="anela">
+              <span>A</span><strong>Anela S.</strong><small>1 preview</small>
+            </button>
+          </div>
+          <div class="metric-grid">
+            <div>
+              <strong id="parsedCount">6</strong>
+              <small>student samples parsed</small>
+            </div>
+            <div>
+              <strong>4</strong>
+              <small>culture anchors found</small>
+            </div>
+            <div>
+              <strong>8</strong>
+              <small>rule flags generated</small>
+            </div>
+          </div>
+        </aside>
+
+        <section class="map-panel" aria-label="Two-track alignment map">
+          <div class="map-toolbar">
+            <div>
+              <p class="eyebrow">2D Metro Diagnostic</p>
+              <h2>Time Delta Alignment</h2>
+            </div>
+            <div class="legend" aria-label="Signal legend">
+              <span><i class="ok"></i>Aligned / mastered</span>
+              <span><i class="warn"></i>Broken prerequisite</span>
+              <span><i class="pending"></i>Pending evidence</span>
+            </div>
+          </div>
+
+          <div class="map-wrap" id="mapWrap">
+            <div class="track-label hist">HIST_284</div>
+            <div class="track-label haw">HAW_101</div>
+            <svg class="edge-layer" viewBox="0 0 1000 980" preserveAspectRatio="none" aria-hidden="true">
+              <line id="edge-ahupuaa" class="edge ok-edge" x1="260" y1="235" x2="740" y2="230"></line>
+              <line id="edge-mahele" class="edge alert-edge active" x1="260" y1="350" x2="740" y2="570"></line>
+              <line id="edge-kuleana" class="edge ok-edge" x1="260" y1="470" x2="740" y2="460"></line>
+              <line id="edge-aina" class="edge ok-edge" x1="260" y1="710" x2="740" y2="650"></line>
+              <g id="relationshipLayer"></g>
+              <text id="edgeLabel" class="edge-label" x="430" y="430">[Temporal Sprint Warning]</text>
+            </svg>
+
+            <div class="rail rail-left" aria-hidden="true"></div>
+            <div class="rail rail-right" aria-hidden="true"></div>
+
+            <div class="week-axis left-axis" aria-label="History course timeline">
+              <button class="node ok" data-node="ahupuaa-h" style="--y: 22%">
+                <b>W3</b><span>Ahupuaa</span>
+              </button>
+              <button class="node alert selected" data-node="mahele-h" data-pattern="great-mahele-overload" style="--y: 35%">
+                <b>W5</b><span>Mahele essay</span>
+              </button>
+              <button class="node ok" data-node="kuleana-h" style="--y: 47%">
+                <b>W7</b><span>Kuleana DBQ</span>
+              </button>
+              <button class="node scenario-node" data-mode="resonance" data-pattern="semester-resonance" style="--y: 60%">
+                <b>W10</b><span>Kamehameha III reform</span>
+              </button>
+              <button class="node ok" data-node="aina-h" style="--y: 71%">
+                <b>W12</b><span>Aina reflection</span>
+              </button>
+              <button class="node scenario-node" data-mode="resonance" data-pattern="semester-resonance" style="--y: 88%">
+                <b>W15</b><span>Land rights essay</span>
+              </button>
+            </div>
+
+            <div class="week-axis right-axis" aria-label="Language course timeline">
+              <button class="node candidate-node" style="--y: 14%">
+                <b>W2</b><span>Malama</span>
+              </button>
+              <button class="node ok" data-node="ahupuaa-l" style="--y: 22%">
+                <b>W3</b><span>Ahupuaa vocab</span>
+              </button>
+              <button class="node ok" data-node="kuleana-l" style="--y: 46%">
+                <b>W7</b><span>Kuleana usage</span>
+              </button>
+              <button class="node alert selected" data-node="mahele-l" style="--y: 58%">
+                <b>W9</b><span>Mahele forms</span>
+              </button>
+              <button class="node ok" data-node="aina-l" style="--y: 66%">
+                <b>W10</b><span>Aina sentence lab</span>
+              </button>
+              <button class="node candidate-node" style="--y: 76%">
+                <b>W12</b><span>Ua past tense</span>
+              </button>
+            </div>
+
+            <button class="edge-hitbox active" data-edge="mahele" aria-label="Open Mahele temporal sprint warning"></button>
+            <button class="edge-hitbox ok-hitbox" data-edge="ahupuaa" aria-label="Open Ahupuaa aligned signal"></button>
+          </div>
+
+          <div class="cascade-panel" aria-label="Dependency impact detector">
+            <div class="cascade-head">
+              <div>
+                <p class="eyebrow">N:M Knowledge Graph</p>
+                <h2>Linked Pattern Analysis</h2>
+              </div>
+            </div>
+            <div class="cascade-summary" id="cascadeSummary">
+              One weak language anchor is currently affecting multiple history tasks.
+            </div>
+            <div class="cascade-list" id="cascadeList"></div>
+          </div>
+        </section>
+
+        <aside class="panel advisor-panel" id="advisorPanel">
+          <div class="panel-head">
+            <p class="eyebrow">Advisor Interceptor</p>
+            <h2 id="signalTitle">Mahele Needs a Bridge</h2>
+          </div>
+          <div class="status-card warning" id="statusCard">
+            <span id="statusIcon">!</span>
+            <div>
+              <strong id="statusText">Course timing: history is 4 weeks early</strong>
+              <small id="statusDetail">History asked for Mahele analysis in Week 5. Language teaches the concept in Week 9.</small>
+            </div>
+          </div>
+          <div class="schema-card readable-card">
+            <p>Course Anchor</p>
+            <strong id="dimConcept">Focus concept: Mahele</strong>
+            <span id="dimCourse">Course: Hawaiian History</span>
+            <span id="dimWeek">History asks for it in Week 5</span>
+          </div>
+          <div class="schema-card readable-card">
+            <p>Student Evidence</p>
+            <strong id="factStudent">Student: Kaleo M.</strong>
+            <span id="factMastered">Language evidence: Not yet secure</span>
+            <span id="factScore">History score: 1.2 / 4.0</span>
+          </div>
+          <blockquote id="advisorNote">
+            Kaleo, this is not a character flaw. Your history task arrived before the language tool was taught. We will bridge the gap together and let next week feel lighter.
+          </blockquote>
+          <button class="recovery-btn" id="recoveryBtn">
+            <span>⚡</span>
+            Pull Week 9 language flashcards to power next history
+          </button>
+        </aside>
+      </section>
+
+      <section class="rollup-strip" aria-label="Data lifecycle">
+        <div>
+          <strong>Hot Store</strong>
+          <span>Current student event stream keeps graph rendering fast.</span>
+        </div>
+        <div>
+          <strong>Cold Archive</strong>
+          <span>Graduated atomic events compress into low-cost storage.</span>
+        </div>
+        <div>
+          <strong>Identity Rollup</strong>
+          <span>Final cultural growth graph remains as a compact lifetime JSON.</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
